@@ -1,3 +1,4 @@
+import logo from "@/assets/ecom-sales-hub-logo.png.asset.json";
 import { Link } from "@tanstack/react-router";
 import { CONTACT_EMAIL } from "@/lib/site-data";
 
@@ -6,7 +7,8 @@ export function SiteFooter() {
     <footer className="bg-navy text-navy-foreground">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-3">
         <div>
-          <p className="font-display text-xl font-extrabold">
+          <img src={logo.url} alt="Ecom Sales Hub logo" className="w-40 rounded-2xl bg-white p-2" />
+          <p className="mt-4 font-display text-xl font-extrabold">
             Ecom<span className="text-accent">Sales</span>Hub
           </p>
           <p className="mt-3 max-w-xs text-sm opacity-70">

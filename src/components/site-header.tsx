@@ -1,3 +1,4 @@
+import logo from "@/assets/ecom-sales-hub-logo.png.asset.json";
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
@@ -16,8 +17,10 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-navy-foreground/10 bg-navy text-navy-foreground">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5">
-        <Link to="/" className="font-display text-xl font-extrabold tracking-tight">
-          Ecom<span className="text-accent">Sales</span>Hub
+        <Link to="/" className="flex items-center gap-3 font-display text-xl font-extrabold tracking-tight">
+          <img src={logo.url} alt="Ecom Sales Hub" className="size-12 rounded-lg bg-white object-contain p-0.5" />
+          <span>
+          Ecom<span className="text-accent">Sales</span>Hub</span>
         </Link>
         <nav className="hidden items-center gap-7 text-sm font-medium lg:flex">
           {links.map((l) => (
