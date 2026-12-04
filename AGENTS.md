@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site content (slides, services, steps, portfolio, contact email) lives in src/lib/site-data.ts; pages read from it. Why: one place to edit copy.
+- Images are Lovable asset pointers in src/assets/*.asset.json. Why: keeps binaries out of the repo.
