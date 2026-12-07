@@ -23,7 +23,7 @@ export function CtaBanner() {
             to="/portfolio"
             className="inline-flex items-center rounded-full border-2 border-primary-foreground px-8 py-4 text-lg font-bold transition hover:bg-primary-foreground hover:text-primary"
           >
-            See our results
+            See sample projects
           </Link>
         </div>
       </div>
