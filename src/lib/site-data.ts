@@ -1,13 +1,14 @@
-import hero1 from "@/assets/hero1.jpg.asset.json";
-import hero2 from "@/assets/hero2.jpg.asset.json";
-import hero3 from "@/assets/hero3.jpg.asset.json";
-import hero4 from "@/assets/hero4.jpg.asset.json";
-import pf1 from "@/assets/pf1.jpg.asset.json";
-import pf2 from "@/assets/pf2.jpg.asset.json";
-import pf3 from "@/assets/pf3.jpg.asset.json";
-import pf4 from "@/assets/pf4.jpg.asset.json";
+import hero1 from "@/assets/photo-hero-laptop.jpg.asset.json";
+import hero2 from "@/assets/photo-hero-phone.jpg.asset.json";
+import hero3 from "@/assets/photo-hero-packing.jpg.asset.json";
+import hero4 from "@/assets/photo-hero-working.jpg.asset.json";
+import pf1 from "@/assets/photo-pf-mobile.jpg.asset.json";
+import pf2 from "@/assets/photo-pf-desk.jpg.asset.json";
+import pf3 from "@/assets/photo-pf-box.jpg.asset.json";
+import pf4 from "@/assets/photo-pf-workspace.jpg.asset.json";
 
 export const CONTACT_EMAIL = "info@ecomsaleshub.com";
+export const SUPPORT_EMAIL = "support@ecomsaleshub.online";
 
 export const heroSlides = [
   {

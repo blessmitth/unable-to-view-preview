@@ -4,8 +4,8 @@ import { PageHero } from "@/components/page-hero";
 import { CtaBanner } from "@/components/cta-banner";
 import { SectionTitle } from "@/components/section-title";
 import { reasons } from "@/lib/site-data";
-import hero4 from "@/assets/hero4.jpg.asset.json";
-import hero2 from "@/assets/hero2.jpg.asset.json";
+import hero4 from "@/assets/photo-hero-working.jpg.asset.json";
+import hero2 from "@/assets/photo-hero-phone.jpg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({

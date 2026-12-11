@@ -18,7 +18,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-navy-foreground/10 bg-navy text-navy-foreground">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5">
         <Link to="/" className="flex items-center gap-3 font-display text-xl font-extrabold tracking-tight">
-          <img src={logo.url} alt="Ecom Sales Hub" className="size-12 rounded-lg bg-white object-contain p-0.5" />
+          <img src={logo.url} alt="Ecom Sales Hub" className="size-12 rounded-full bg-white object-contain p-1 ring-2 ring-accent" />
           <span>
           Ecom<span className="text-accent">Sales</span>Hub</span>
         </Link>

@@ -8,7 +8,7 @@ import { SectionTitle } from "@/components/section-title";
 import { FaqList } from "@/components/faq-list";
 import { CheckCircle2 } from "lucide-react";
 import { reasons, services } from "@/lib/site-data";
-import hero1 from "@/assets/hero1.jpg.asset.json";
+import hero1 from "@/assets/photo-hero-laptop.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({

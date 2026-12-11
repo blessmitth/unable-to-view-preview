@@ -1,13 +1,13 @@
 import logo from "@/assets/ecom-sales-hub-logo.png.asset.json";
 import { Link } from "@tanstack/react-router";
-import { CONTACT_EMAIL } from "@/lib/site-data";
+import { CONTACT_EMAIL, SUPPORT_EMAIL } from "@/lib/site-data";
 
 export function SiteFooter() {
   return (
     <footer className="bg-navy text-navy-foreground">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-3">
         <div>
-          <img src={logo.url} alt="Ecom Sales Hub logo" className="w-40 rounded-2xl bg-white p-2" />
+          <img src={logo.url} alt="Ecom Sales Hub logo" className="size-28 rounded-full bg-white object-contain p-2 ring-4 ring-accent" />
           <p className="mt-4 font-display text-xl font-extrabold">
             Ecom<span className="text-accent">Sales</span>Hub
           </p>
@@ -25,6 +25,10 @@ export function SiteFooter() {
           <p className="font-semibold">Let's build a stronger online business.</p>
           <a href={`mailto:${CONTACT_EMAIL}`} className="mt-2 inline-block text-accent hover:underline">
             {CONTACT_EMAIL}
+          </a>
+          <p className="mt-3 opacity-70">Customer support</p>
+          <a href={`mailto:${SUPPORT_EMAIL}`} className="inline-block text-accent hover:underline">
+            {SUPPORT_EMAIL}
           </a>
         </div>
       </div>
