@@ -52,7 +52,7 @@ function About() {
               We combine strategy with hands-on execution. That means you get a clear plan and a team that carries it out, keeps you informed and stays focused on results that matter to your business.
             </p>
           </div>
-          <img src={hero4.url} alt="Online store operations" loading="lazy" width={1792} height={1008} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl" />
+          <img src={hero4.url} alt="Online store operations" loading="lazy" width={960} height={640} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl" />
         </div>
       </section>
       <section className="bg-muted px-5 py-20">
@@ -84,7 +84,7 @@ function About() {
             </ol>
           </div>
           <div>
-            <img src={hero2.url} alt="Marketing analytics for an online store" loading="lazy" width={1792} height={1008} className="aspect-video w-full rounded-3xl object-cover shadow-xl" />
+            <img src={hero2.url} alt="Marketing analytics for an online store" loading="lazy" width={960} height={640} className="aspect-video w-full rounded-3xl object-cover shadow-xl" />
             <h3 className="mt-10 font-display text-2xl font-bold">Problems we help solve</h3>
             <ul className="mt-5 grid gap-3">
               {problems.map((p) => (

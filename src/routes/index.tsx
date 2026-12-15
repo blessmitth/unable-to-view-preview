@@ -50,7 +50,7 @@ function Index() {
             </p>
             <Link to="/about" className="mt-8 inline-flex font-bold text-primary hover:underline">More about us →</Link>
           </div>
-          <img src={hero1.url} alt="Ecom Sales Hub team planning an online store" loading="lazy" width={1792} height={1008} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl" />
+          <img src={hero1.url} alt="Ecom Sales Hub team planning an online store" loading="lazy" width={960} height={640} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl" />
         </div>
       </section>
       <section className="bg-muted px-5 py-20">

@@ -30,8 +30,8 @@ export function HeroSlider() {
           key={s.image}
           src={s.image}
           alt=""
-          width={1792}
-          height={1008}
+          width={960}
+          height={640}
           fetchPriority={i === 0 ? "high" : "low"}
           className={`absolute inset-0 -z-20 size-full object-cover transition-opacity duration-1000 ${
             i === index ? "animate-kenburns opacity-100" : "opacity-0"

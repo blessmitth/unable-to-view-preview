@@ -32,3 +32,4 @@ use the editor.
 ## Project rules
 - Site content (slides, services, steps, portfolio, contact email) lives in src/lib/site-data.ts; pages read from it. Why: one place to edit copy.
 - Images are Lovable asset pointers in src/assets/*.asset.json. Why: keeps binaries out of the repo.
+- Photos are real CC0 stock photos (StockSnap), uploaded as asset pointers. Why: owner forbids AI-generated images.

@@ -8,7 +8,7 @@ export function PortfolioGrid({ limit, detailed }: { limit?: number; detailed?: 
       {items.map((p) => (
         <article key={p.name} className="group overflow-hidden rounded-2xl border bg-card shadow-sm transition hover:shadow-xl">
           <div className="relative aspect-[4/3] overflow-hidden">
-            <img src={p.image} alt={`${p.name} sample project`} width={1472} height={1104} loading="lazy"
+            <img src={p.image} alt={`${p.name} sample project`} width={960} height={640} loading="lazy"
               className="size-full object-cover transition duration-700 group-hover:scale-105" />
             <span className="absolute left-4 top-4 rounded-full bg-navy px-3 py-1 text-xs font-bold uppercase tracking-wider text-navy-foreground">
               Sample project
