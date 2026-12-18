@@ -44,7 +44,7 @@ function Services() {
               <div className="grid items-start gap-12 lg:grid-cols-2">
                 <div className={i % 2 ? "lg:order-2" : ""}>
                   <span className="inline-flex size-14 items-center justify-center rounded-2xl bg-primary text-primary-foreground"><Icon className="size-7" /></span>
-                  <p className="mt-6 text-sm font-bold uppercase tracking-[0.2em] text-accent">Service 0{i + 1}</p>
+                  <p className="mt-6 text-sm font-bold uppercase tracking-[0.2em] text-primary">Service 0{i + 1}</p>
                   <h2 className="mt-2 font-display text-3xl font-extrabold text-primary md:text-5xl">{s.title}</h2>
                   <p className="mt-5 text-lg text-muted-foreground">{s.detail}</p>
                   <div className="mt-8 rounded-2xl border-l-4 border-accent bg-card p-6">

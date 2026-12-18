@@ -43,7 +43,7 @@ function About() {
           <div>
             <SectionTitle eyebrow="Who we are" title="One team for every part of your online store." />
             <p className="text-lg text-muted-foreground">
-              Blessing founded Ecom Sales Hub after seeing too many good products held back by weak online stores: pages that did not build trust, listings that did not explain the product, and marketing that cost money without bringing in customers.
+              Founded by Blessing, Ecom Sales Hub brings together the services an online business needs to build a stronger store. We help address common challenges such as pages that do not build trust, listings that do not explain the product, and marketing without a clear direction.
             </p>
             <p className="mt-4 text-lg text-muted-foreground">
               Today Ecom Sales Hub works as a growth partner for online businesses. Rather than offering one isolated service, we look at the whole store, from the first impression to the checkout and the follow-up email, and improve the parts that hold sales back.
@@ -84,7 +84,7 @@ function About() {
             </ol>
           </div>
           <div>
-            <img src={hero2.url} alt="Marketing analytics for an online store" loading="lazy" width={960} height={640} className="aspect-video w-full rounded-3xl object-cover shadow-xl" />
+            <img src={hero2.url} alt="Mobile phone used in an eCommerce workspace" loading="lazy" width={960} height={640} className="aspect-video w-full rounded-3xl object-cover shadow-xl" />
             <h3 className="mt-10 font-display text-2xl font-bold">Problems we help solve</h3>
             <ul className="mt-5 grid gap-3">
               {problems.map((p) => (

@@ -40,7 +40,7 @@ function Index() {
       <section className="px-5 py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
           <div>
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-accent">Welcome to Ecom Sales Hub</p>
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-primary">Welcome to Ecom Sales Hub</p>
             <h2 className="mt-3 font-display text-3xl font-extrabold text-primary md:text-5xl">An eCommerce growth company that does the work with you.</h2>
             <p className="mt-6 text-lg text-muted-foreground">
               Ecom Sales Hub helps online businesses build stores that look professional, attract the right customers and sell consistently. Founded by Blessing, our team brings store design, product listings, marketing and day-to-day store management together in one place.
@@ -50,14 +50,7 @@ function Index() {
             </p>
             <Link to="/about" className="mt-8 inline-flex font-bold text-primary hover:underline">More about us →</Link>
           </div>
-          <img src={hero1.url} alt="Ecom Sales Hub team planning an online store" loading="lazy" width={960} height={640} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl" />
-        </div>
-      </section>
-      <section className="bg-muted px-5 py-20">
-        <div className="mx-auto max-w-7xl">
-          <SectionTitle eyebrow="Our services" title="Everything your store needs to sell more."
-            text="Four connected services cover the full life of an online store, from the first design to daily running. Choose one, or let our team bring them together into one growth plan." />
-          <ServicesGrid />
+          <img src={hero1.url} alt="Laptop workspace for planning an online store" loading="lazy" width={960} height={640} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl" />
         </div>
       </section>
       <section className="px-5 py-20">
@@ -74,6 +67,13 @@ function Index() {
           </div>
         </div>
       </section>
+      <section className="bg-muted px-5 py-20">
+        <div className="mx-auto max-w-7xl">
+          <SectionTitle eyebrow="Our services" title="Everything your store needs to sell more."
+            text="Four connected services cover the full life of an online store, from the first design to daily running. Choose one, or let our team bring them together into one growth plan." />
+          <ServicesGrid />
+        </div>
+      </section>
       <section className="bg-navy px-5 py-20 text-navy-foreground">
         <div className="mx-auto max-w-7xl">
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-accent">Service highlights</p>
@@ -87,14 +87,6 @@ function Index() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-      <section className="px-5 py-20">
-        <div className="mx-auto max-w-7xl">
-          <SectionTitle eyebrow="Our process" title="A clear path from first call to steady growth."
-            text="Every project follows the same four stages, so you always know what is happening and what comes next." />
-          <ProcessSteps />
-          <Link to="/process" className="mt-8 inline-flex font-bold text-primary hover:underline">See the full process →</Link>
         </div>
       </section>
       <section className="bg-muted px-5 py-20">
@@ -116,6 +108,14 @@ function Index() {
               <li key={b} className="flex gap-3 rounded-2xl border bg-card p-5 font-medium"><CheckCircle2 className="size-5 shrink-0 text-accent" />{b}</li>
             ))}
           </ul>
+        </div>
+      </section>
+      <section className="px-5 py-20">
+        <div className="mx-auto max-w-7xl">
+          <SectionTitle eyebrow="Our process" title="A clear path from first call to steady growth."
+            text="Every project follows the same four stages, so you always know what is happening and what comes next." />
+          <ProcessSteps />
+          <Link to="/process" className="mt-8 inline-flex font-bold text-primary hover:underline">See the full process →</Link>
         </div>
       </section>
       <section className="bg-muted px-5 py-20">

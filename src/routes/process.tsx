@@ -54,7 +54,7 @@ function Process() {
                     <Icon className="size-6" />
                   </span>
                   <div className="rounded-3xl border bg-card p-8 shadow-sm">
-                    <p className="text-sm font-bold uppercase tracking-[0.2em] text-accent">Step 0{i + 1}</p>
+                    <p className="text-sm font-bold uppercase tracking-[0.2em] text-primary">Step 0{i + 1}</p>
                     <h2 className="mt-2 font-display text-3xl font-extrabold text-primary">{s.title}</h2>
                     <p className="mt-2 text-lg font-medium">{s.text}</p>
                     <div className="mt-6 grid gap-6 md:grid-cols-2">
